@@ -1,0 +1,93 @@
+html,
+body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #101418;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+#app {
+  position: fixed;
+  inset: 0;
+}
+
+#app canvas {
+  display: block;
+}
+
+#ui {
+  position: fixed;
+  left: 50%;
+  bottom: 16px;
+  transform: translateX(-50%);
+  width: min(920px, calc(100vw - 24px));
+  box-sizing: border-box;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: rgba(16, 20, 24, 0.72);
+  backdrop-filter: blur(6px);
+  color: #e8eef4;
+  font-size: 13px;
+}
+
+#ui .row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+#ui .row.small {
+  margin-top: 6px;
+  justify-content: space-between;
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+#ui button {
+  padding: 6px 12px;
+  border: 0;
+  border-radius: 8px;
+  background: #2f80ed;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+#ui button:hover {
+  background: #4393ff;
+}
+
+#scrub {
+  flex: 1;
+  min-width: 80px;
+}
+
+#time {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+#error {
+  position: fixed;
+  inset: 0;
+  margin: 0;
+  padding: 24px;
+  color: #ffb4a8;
+  background: #101418;
+  white-space: pre-wrap;
+  font-size: 14px;
+}
+
+#error[hidden] {
+  display: none;
+}
+
+body.render-mode #ui {
+  display: none;
+}
+
+body.render-mode #app {
+  position: static;
+}

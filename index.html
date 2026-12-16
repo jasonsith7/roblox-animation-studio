@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Roblox Animation Studio</title>
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <div id="app"></div>
+
+    <div id="ui">
+      <div class="row">
+        <button id="btn-play" type="button">Pause</button>
+        <button id="btn-restart" type="button">Restart</button>
+        <button id="btn-camera" type="button">Camera: Cinematic</button>
+        <input id="scrub" type="range" min="0" max="1" step="0.01" value="0" aria-label="Timeline" />
+        <span id="time">0:00.0 / 0:00.0</span>
+      </div>
+      <div class="row small">
+        <span id="shot"></span>
+        <span class="keys">Space play/pause &middot; R restart &middot; F free camera &middot; &larr;/&rarr; seek 1s</span>
+      </div>
+    </div>
+
+    <pre id="error" hidden></pre>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Build and render output
+dist/
+out/
+frames/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment
+.env
+.env.*
+
+# Editors and OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
